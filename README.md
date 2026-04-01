@@ -4,16 +4,6 @@
 
 A machine learning web app that classifies movie reviews as \*\*Positive\*\* or \*\*Negative\*\*.
 
-
-
-!\[Python](https://img.shields.io/badge/Python-3.10-blue)
-
-!\[Flask](https://img.shields.io/badge/Flask-2.0-green)
-
-!\[Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML-orange)
-
-
-
 \---
 
 
